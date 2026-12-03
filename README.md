@@ -7,7 +7,7 @@
 - **lab1** — ЛР № 1: Анализ пассажиров корабля «Титаник» (Pandas)
 - **lab2** — ЛР № 2: Pandas и основы Python (генерация данных, фильтрация, 2D/3D-графики)
 - **lab3** — ЛР № 3: Линейная и полиномиальная регрессия, регуляризация Ridge (Communities and Crime)
-- **lab4** — ЛР № 4: Основы нейронных сетей: Perceptron и MLPClassifier (Weight Lifting Exercises monitored with Inertial Measurement Units)
+- **lab4** — ЛР № 4: Основы нейронных сетей: Perceptron и MLPClassifier (Weight Lifting Exercises monitored Inertial Measurement Units)
 - **lab5** — ЛР № 5: Алгоритмы кластеризации данных (SMS Spam Collection)
 - **lab6** — ЛР № 6: Свёрточные нейронные сети в Keras (CMU Face Images)
 
